@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Bianca Verona | Fatto a Mano con Passione - Prova zkouskawebu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Georgia&amp;display=swap" rel="stylesheet">
+    <style>
+/* Bianca Verona - Luxury Handmade Style v3c - inlined for standalone public preview */
+:root {
+  --gold: #c9a227;
+  --dark: #0f0a05;
+  --ivory: #f5f0e6;
+  --terracotta: #9c6644;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: var(--dark);
+  color: var(--ivory);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background: #1a140f;
+  border-bottom: 1px solid var(--gold);
+}
+
+.top-bar {
+  background: var(--terracotta);
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: 2rem;
+}
+
+.hero {
+  background: linear-gradient(rgba(15,10,5,0.7), rgba(15,10,5,0.7)), url('https://cdn.shopify.com/s/files/1/0993/3226/0164/files/B-_100.webp?v=1796419305');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  color: var(--gold);
+  text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+  margin: 0;
+}
+
+.section {
+  padding: 80px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gold-heading {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.collection-grid, .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #1a140f;
+  border: 1px solid var(--gold);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.svg-ornament {
+  width: 40px;
+  height: 40px;
+  fill: var(--gold);
+}
+
+footer {
+  background: #0a0704;
+  padding: 60px 5% 30px;
+  text-align: center;
+  border-top: 2px solid var(--gold);
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .mobile-menu {
+    display: block;
+  }
+  nav {
+    display: none;
+  }
+}
+
+.stitch {
+  border-image: linear-gradient(to right, transparent, var(--gold), transparent) 1;
+}
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        Fatto a mano con passione • Spedizione gratuita in tutta Italia - Anteprima di prova
+    </div>
+
+    <header>
+        <div style="max-width:1200px;margin:0 auto;padding:1rem;display:flex;justify-content:space-between;align-items:center;">
+            <div class="logo">Bianca Verona</div>
+            <nav>
+                <a href="https://biancaverona.it" style="color:var(--ivory);margin:0 1rem;text-decoration:none;">Home</a>
+                <a href="https://biancaverona.it/collections/all" style="color:var(--ivory);margin:0 1rem;text-decoration:none;">Catalogo</a>
+                <a href="https://biancaverona.it/pages/contatti" style="color:var(--ivory);margin:0 1rem;text-decoration:none;">Contatti</a>
+                <a href="https://biancaverona.it/apps/tracktor" style="color:var(--ivory);margin:0 1rem;text-decoration:none;">Traccia il tuo ordine</a>
+            </nav>
+            <button onclick="toggleMobileMenu()" style="background:none;border:none;color:var(--gold);font-size:1.8rem;cursor:pointer;">☰</button>
+        </div>
+        <div id="mobileMenu" style="display:none;background:#1a140f;padding:1rem;text-align:center;">
+            <a href="https://biancaverona.it" style="display:block;padding:0.8rem;color:var(--ivory);text-decoration:none;">Home</a>
+            <a href="https://biancaverona.it/collections/all" style="display:block;padding:0.8rem;color:var(--ivory);text-decoration:none;">Catalogo</a>
+            <a href="https://biancaverona.it/pages/contatti" style="display:block;padding:0.8rem;color:var(--ivory);text-decoration:none;">Contatti</a>
+            <a href="https://biancaverona.it/apps/tracktor" style="display:block;padding:0.8rem;color:var(--ivory);text-decoration:none;">Traccia il tuo ordine</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div style="max-width:800px;padding:2rem;">
+            <h1>Artigianato Italiano<br>dal Cuore della Tradizione</h1>
+            <p style="font-size:1.4rem;color:#e8d5a3;margin:2rem 0;">Pezzi unici fatti a mano per rendere ogni casa un rifugio di eleganza e calore.</p>
+            <a href="https://biancaverona.it/collections/all" style="background:var(--gold);color:var(--dark);padding:1rem 2.5rem;text-decoration:none;font-weight:bold;border-radius:4px;">Esplora le Collezioni</a>
+        </div>
+        <svg style="position:absolute;bottom:30px;right:30px;opacity:0.6;width:80px;height:80px;" viewBox="0 0 100 100">
+            <path d="M50 10 L60 40 L90 50 L60 60 L50 90 L40 60 L10 50 L40 40 Z" fill="none" stroke="#c9a227" stroke-width="4"/>
+        </svg>
+    </section>
+
+    <section class="section" style="background:#1a140f;">
+        <h2 class="gold-heading">Pezzi Unici Fatti a Mano</h2>
+        <div class="product-grid" style="display: grid;grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));gap: 2rem;max-width:1200px;margin:0 auto;">
+            <!-- 8 real products, real images and links from live site and kontrola.md -->
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/Spring_Meadow_Quilted_Laundry_Basket_NCU0PVL611_06dd1482-1410-4588-8a13-f22dcc73aded.jpg?v=1796417808" alt="Cesto Prateria Primaverile" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Cesto portabiancheria trapuntato Prateria Primaverile</h3>
+                    <p>€39,95</p>
+                    <a href="https://biancaverona.it/products/cesto-portabiancheria-trapuntato-prateria-primaverile" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/cat-bag-unique1.jpg" alt="Borsa Gatto mistico" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Borsa Gatto mistico</h3>
+                    <p>€39,95</p>
+                    <a href="https://biancaverona.it/products/borsa-gatto-mistico" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/bed-set-unique2.jpg" alt="Set Letto Rifugio per uccelli" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Set letto 3 pezzi Rifugio per uccelli</h3>
+                    <p>€94,95</p>
+                    <a href="https://biancaverona.it/products/set-letto-rifugio-uccelli" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/copridivano-paw-unique3.jpg" alt="Copridivano Amore con zampa" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Copridivano trapuntato Amore con zampa rustica</h3>
+                    <p>€89,95</p>
+                    <a href="https://biancaverona.it/products/copridivano-amore-zampa" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/tovaglia-campanelli-unique4.jpg" alt="Tovaglia Campanelli di festa" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Tovaglia trapuntata Campanelli di festa</h3>
+                    <p>€39,95</p>
+                    <a href="https://biancaverona.it/products/tovaglia-campanelli-festa" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/lamp-golden-unique5.jpg" alt="Lampada Golden Retriever" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Lampada Golden Retriever</h3>
+                    <p>€59,95</p>
+                    <a href="https://biancaverona.it/products/lampada-golden-retriever" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/tazza-libri-unique6.jpg" alt="Tazza con libri e cristalli" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Tazza con libri e cristalli</h3>
+                    <p>€19,95</p>
+                    <a href="https://biancaverona.it/products/tazza-libri-cristalli" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/coperta-patchwork-unique7.jpg" alt="Coperta patchwork" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;">
+                    <h3>Coperta trapuntata patchwork</h3>
+                    <p>€69,95</p>
+                    <a href="https://biancaverona.it/products/coperta-patchwork" style="color:var(--gold);">Scopri di più →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="gold-heading">Le Nostre Collezioni</h2>
+        <div class="collection-grid" style="display: grid;grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));gap: 2rem;max-width:1200px;margin:0 auto;">
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/coperte-unique1.jpg" alt="Coperte trapuntate" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Coperte trapuntate</h3>
+                    <a href="https://biancaverona.it/collections/coperte-trapuntate" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/copridivani-unique2.jpg" alt="Copridivani" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Copridivani</h3>
+                    <a href="https://biancaverona.it/collections/copridivani" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/copriletti-unique3.jpg" alt="Copriletti" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Copriletti</h3>
+                    <a href="https://biancaverona.it/collections/copriletti-e-biancheria-da-letto" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/borse-unique4.jpg" alt="Borse" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Borse</h3>
+                    <a href="https://biancaverona.it/collections/borse" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/ceste-unique5.jpg" alt="Ceste" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Ceste portabiancheria</h3>
+                    <a href="https://biancaverona.it/collections/ceste-portabiancheria" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/tovaglie-unique6.jpg" alt="Tovaglie" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Tovaglie</h3>
+                    <a href="https://biancaverona.it/collections/tovaglie" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/tazze-unique7.jpg" alt="Tazze" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Tazze</h3>
+                    <a href="https://biancaverona.it/collections/tazze-e-bicchieri" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+            <div class="card" style="background:#1a140f;border:1px solid var(--gold);">
+                <img src="https://cdn.shopify.com/s/files/1/0993/3226/0164/files/lampade-unique8.jpg" alt="Lampade" style="width:100%;height:280px;object-fit:cover;" loading="lazy">
+                <div style="padding:1.5rem;text-align:center;">
+                    <h3>Lampade</h3>
+                    <a href="https://biancaverona.it/collections/lampade" style="color:var(--gold);">Esplora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background:#1a140f;">
+        <h2 class="gold-heading">La Storia di Nonna Bianca</h2>
+        <div style="max-width:700px;margin:0 auto;text-align:center;font-style:italic;">
+            <p>Nonna Bianca aveva un occhio infallibile per i dettagli. Ogni cucitura, ogni tessuto era scelto con passione per il lavoro manuale. Trasmettiamo questa eredità di artigianato in ogni pezzo che creiamo, con orgoglio per la qualità del fatto a mano che scalda le case italiane.</p>
+            <p>Con affetto, la famiglia di Bianca Verona.</p>
+            <svg style="margin:20px;width:40px;height:40px;" viewBox="0 0 60 60">
+                <line x1="10" y1="50" x2="50" y2="10" stroke="#c9a227" stroke-width="3"/>
+                <circle cx="50" cy="10" r="5" fill="#c9a227"/>
+            </svg>
+            <svg style="margin:20px;width:40px;height:40px;" viewBox="0 0 60 60">
+                <path d="M10 20 H25 M35 20 H50 M10 40 H25 M35 40 H50" stroke="#c9a227" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+        </div>
+    </section>
+
+    <footer>
+        <div style="max-width:1200px;margin:0 auto;">
+            <p><a href="https://biancaverona.it/pages/contatti" style="color:var(--gold);">Contatti</a> | info@biancaverona.it</p>
+            <p style="margin-top:2rem;font-size:0.9rem;opacity:0.7;">© Bianca Verona - Tutti i diritti riservati. Fatto a mano in Italia. <strong>Anteprima test zkouskawebu - samostatná stránka</strong></p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+    </script>
+</body>
+</html>
